@@ -1,0 +1,41 @@
+Information for Stream CONTEXT created 2026-12-10 10:56:18
+
+                Subjects: context.*
+                Replicas: 1
+                 Storage: File
+
+Options:
+
+               Retention: Limits
+         Acknowledgments: true
+          Discard Policy: Old
+        Duplicate Window: 2m0s
+              Direct Get: true
+    Allows Batch Publish: false
+         Allows Counters: false
+       Allows Msg Delete: true
+  Allows Per-Message TTL: false
+            Allows Purge: true
+        Allows Schedules: false
+          Allows Rollups: false
+
+Limits:
+
+        Maximum Messages: unlimited
+     Maximum Per Subject: unlimited
+           Maximum Bytes: unlimited
+             Maximum Age: unlimited
+    Maximum Message Size: unlimited
+       Maximum Consumers: unlimited
+
+State:
+
+            Host Version: 2.14.2
+      Required API Level: 0 hosted at level 4
+                Messages: 4
+                   Bytes: 1.7 KiB
+          First Sequence: 1 @ 2026-12-10 11:02:47
+           Last Sequence: 4 @ 2026-12-10 12:57:39
+        Active Consumers: 1
+      Number of Subjects: 1
+

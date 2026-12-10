@@ -1,0 +1,9 @@
+ tenant_id |     source_uri     | sensitivity |      freshness_ts      
+-----------+--------------------+-------------+------------------------
+ demo      | file://handbook.md | internal    | 2026-06-28 00:00:00+00
+ demo      | file://handbook.md | internal    | 2026-06-28 00:00:00+00
+ demo      | file://handbook.md | internal    | 2026-06-28 00:00:00+00
+ demo      | file://handbook.md | internal    | 2026-06-28 00:00:00+00
+ demo      | file://handbook.md | internal    | 2026-01-01 00:00:00+00
+(5 rows)
+
