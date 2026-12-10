@@ -3,3 +3,6 @@ psycopg[binary]==3.3.4
 pytest==8.3.4
 fastapi[standard]
 uvicorn[standard]
+httpx>=0.28,<1
+pydantic>=2,<3
+rich>=14,<15
